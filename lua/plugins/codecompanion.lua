@@ -39,8 +39,7 @@ return {
               name = "vllm",
               formatted_name = "vLLM",
               env = {
-                -- Replace with your vLLM server URL (no trailing slash)
-                url = "VVLM_API_BASE",
+                url = "VLLM_API_BASE",
                 api_key = "VLLM_API_KEY",
                 chat_url = "/v1/chat/completions",
                 models_endpoint = "/v1/models",
